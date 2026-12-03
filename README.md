@@ -24,30 +24,39 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+Open the Fusion application and sign in with your education account.
+Open the 3D chair model named 6.2 that you created earlier.
+Check that all the chair parts (legs, seat, backrest, and rails) are present and the dimensions are correct.
+Click the file option and choose to create a new drawing from the design.
+In the dialog box, select the drawing standard (ISO or ANSI), units (millimetres or centimetres), and sheet size.
+Click OK so that a new drawing tab opens next to the model tab.
+Choose a base view from the Create panel and place the front or side view of the chair on the sheet.
+Set the scale of the view (for example 1:1 or 6.2:1) and check that it fits the sheet.
+Use the projected view option to add the top view below and the side view beside the first one.
+Keep the views well spaced so that dimensions and notes can be added without overlapping.
+Add centre lines and hidden lines wherever they are needed to show the internal edges, such as the leg joints.
+Go to the Dimensions panel and select the dimension tool.
+Dimension the overall width of the seat (35), the seat depth (43), and the total length (55).
+Dimension the heights, such as the back height (52.47), the leg height (40), and the seat thickness (6).
+Add the rail spacing dimensions (12, 4, 16, 19.03) on the side view.
+Add the length dimension (60.99) on the top view.
+Use the radius dimension tool to mark the rounded corners of the backrest, giving R2 and R3 with leader lines.
+Check that every dimension is clear, not repeated, and placed outside the views.
+Fill in the title block with the drawing name (6.2), the name of the designer, the date, the scale, and the sheet number (1/1).
+Save the drawing, then export it as a PDF or print it for submission.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+<img width="1913" height="950" alt="Screenshot 2026-12-03 161911" src="https://github.com/user-attachments/assets/45626720-46f2-4124-8ff3-fb180a962e11" />
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+<img width="1917" height="1008" alt="Screenshot 2026-12-03 161935" src="https://github.com/user-attachments/assets/70e67e8c-945a-4cd5-bcf1-edab080b77cb" />
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
-## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+RESULT: 
+Thus, a design of various parts of a mechanical component and assemble it using a 
+bottom-up approach in orthographic view has been done
 
-## OUTPUT:
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
