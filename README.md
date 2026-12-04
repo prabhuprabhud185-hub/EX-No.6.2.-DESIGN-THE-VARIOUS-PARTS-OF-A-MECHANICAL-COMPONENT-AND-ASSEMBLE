@@ -24,8 +24,6 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-Open the Fusion application and sign in with your education account.
-Open the 3D chair model named 6.2 that you created earlier.
 Check that all the chair parts (legs, seat, backrest, and rails) are present and the dimensions are correct.
 Click the file option and choose to create a new drawing from the design.
 In the dialog box, select the drawing standard (ISO or ANSI), units (millimetres or centimetres), and sheet size.
@@ -46,9 +44,15 @@ Fill in the title block with the drawing name (6.2), the name of the designer, t
 Save the drawing, then export it as a PDF or print it for submission.
 
 
-<img width="1913" height="950" alt="Screenshot 2026-12-03 161911" src="https://github.com/user-attachments/assets/45626720-46f2-4124-8ff3-fb180a962e11" />
+OUTPUT:
 
-<img width="1917" height="1008" alt="Screenshot 2026-12-03 161935" src="https://github.com/user-attachments/assets/70e67e8c-945a-4cd5-bcf1-edab080b77cb" />
+
+
+
+
+<img width="1913" height="950" alt="Screenshot 2026-12-03 161911" src="https://github.com/user-attachments/assets/6f4d82b4-efa9-4510-b0aa-b1928d4e9fad" />
+<img width="1917" height="1008" alt="Screenshot 2026-12-03 161935" src="https://github.com/user-attachments/assets/9fd51860-79bd-4cb7-ad04-84cc5054e0eb" />
+
 
 
 
